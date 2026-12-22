@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Конная прогулка</title>
+</head>
+<body>
+  <header>
+    <h1><svg viewBox="0 0 48 48" aria-hidden="true">
+      <path d="M9 41c3-8 9-9 11-18l-8 5-6-2-1-5L17 9l-1-6 7 5C35 6 43 20 42 33l-5-5 2 11M23 8l-1-5 6 6M27 13c8 7 9 18 4 28M10 23l-1 1M18 15l2-1"/>
+    </svg>Конная прогулка</h1>
+    <nav>
+      <button id="pause" aria-label="Пауза" title="Пауза · Пробел"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="3.3"/></svg></button>
+      <button id="full" aria-label="На весь экран" title="Полный экран · F"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></button>
+    </nav>
+  </header>
+  <footer>
+    <div class="status">
+      <svg viewBox="0 0 40 40"><path d="M7 5h7c-5 12-4 23 6 23S31 17 26 5h7c8 14 3 30-13 30S-1 19 7 5Z"/><path stroke-dasharray="1 6" stroke-width="2.5" d="M8 12C4 37 36 39 32 12"/></svg>
+      <span id="gait"></span><span class="bars"><i></i><i></i><i></i></span>
+    </div>
+    <div class="keys"><span><kbd>W</kbd><kbd>S</kbd> Аллюр</span><span><kbd>A</kbd><kbd>D</kbd> Поворот</span></div>
+  </footer>
+  <aside><h2>Пауза</h2><button id="resume">Продолжить</button></aside>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
